@@ -1,4 +1,4 @@
-# Análisis de Datos en Microsoft Power BI de datos financieros
+# Análisis de Datos en Microsoft Power BI de Datos Financieros
 
 ## Descripción
 
